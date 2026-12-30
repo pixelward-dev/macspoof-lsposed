@@ -12,10 +12,11 @@ An LSPosed module that automatically assigns a new Wi-Fi MAC address when reconn
 ## Installation
 
 1. Install the APK from the latest release.
-2. Enable the module in LSPosed (Vector).
-3. Set the scope to **System Framework**.
-4. Soft reboot the device.
-5. Reconnect to Wi-Fi to apply a new MAC address.
+2. Give the app root access.
+3. Enable the module in LSPosed (Vector).
+4. Set the scope to **System Framework**.
+5. Soft reboot the device.
+6. Reconnect to Wi-Fi to apply a new MAC address.
 
 ## Tested on
 
