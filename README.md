@@ -1,2 +1,28 @@
-# macspoof-lsposed
-LSPosed module that automatically assigns a new Wi-Fi MAC address on reconnect.
+# MacSpoof LSPosed
+
+An LSPosed module that automatically assigns a new Wi-Fi MAC address when reconnecting.
+
+## Changes in v0.1.2
+
+- Automatically generates a new MAC address on reconnect.
+- Includes a 5-second guard to avoid repeated changes during reconnect.
+- Runs with the **System Framework** scope.
+- Requires a soft reboot after enabling the module.
+
+## Installation
+
+1. Install the APK from the latest release.
+2. Enable the module in LSPosed (Vector).
+3. Set the scope to **System Framework**.
+4. Soft reboot the device.
+5. Reconnect to Wi-Fi to apply a new MAC address.
+
+## Tested on
+
+- Pixel 9 Pro
+- Vector LSPosed
+
+## Notes
+
+- Behavior may vary by device, ROM, and LSPosed implementation.
+- Disable the module and soft reboot to return to the previous behavior.
