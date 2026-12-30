@@ -2,8 +2,12 @@
 
 An LSPosed module that automatically assigns a new Wi-Fi MAC address when reconnecting.
 
-## Changes in v0.1.2
+Latest version: v0.1.3
 
+## Changes in v0.1.3
+
+- Fixed a crash when tapping Random.
+- Added a Refresh button.
 - Automatically generates a new MAC address on reconnect.
 - Includes a 5-second guard to avoid repeated changes during reconnect.
 - Runs with the **System Framework** scope.
