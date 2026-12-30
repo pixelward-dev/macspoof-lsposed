@@ -31,3 +31,6 @@ Latest version: v0.1.3
 
 - Behavior may vary by device, ROM, and LSPosed implementation.
 - Disable the module and soft reboot to return to the previous behavior.
+- Note: Android 16 Developer options already includes a "Wi-Fi non-persistent MAC randomization" option, which may make this module unnecessary on devices that have it. This module differs mainly by providing a manual button to generate a new MAC on demand and a log of changes.
+- Source is now included in this repository. Building with build.sh requires the libxposed API dependency (libs/libxposed-api-101.0.1.aar), which is not included in the repo.
+
